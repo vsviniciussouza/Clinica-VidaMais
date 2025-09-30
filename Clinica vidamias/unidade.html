@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unidade - Clínica Vida+</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="tema-unidade">
+  <header>
+    <nav class="menu">
+      <h1>Clínica Vida+</h1>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="agendar.html">Agendar Consulta</a></li>
+        <li><a href="medico.html">Médicos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="unidade.html">Unidades</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="fade-in">
+    <section class="unidade">
+      <h2>Unidade Central</h2>
+
+      
+      <figure class="glass">
+        <img src="img/fachada.jpg" alt="Fachada da clínica">
+        <figcaption>Nossa unidade central localizada no coração da cidade.</figcaption>
+      </figure>
+
+      
+      <div class="tabela-medicos glass">
+        <h3>Médicos Disponíveis</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Especialidade</th>
+              <th>Horário</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Dra. Ana Souza</td>
+              <td>Pediatria</td>
+              <td>Seg e Qua - 08h às 12h</td>
+            </tr>
+            <tr>
+              <td>Dr. Carlos Lima</td>
+              <td>Ortopedia</td>
+              <td>Ter e Qui - 14h às 18h</td>
+            </tr>
+            <tr>
+              <td>Dr. João Silva</td>
+              <td>Cardiologia</td>
+              <td>Sex - 08h às 16h</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      
+      <div class="avaliacao glass">
+        <h3>Avalie nossa Unidade</h3>
+        <form>
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" required>
+
+          <label for="comentario">Comentário:</label>
+          <textarea id="comentario" rows="4" required></textarea>
+
+          <label for="satisfacao">Nível de satisfação:</label>
+          <meter id="satisfacao" value="0.8" min="0" max="1">80%</meter>
+
+          <button type="submit">Enviar Avaliação</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Clínica Vida+. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendar Consulta - Clínica Vida+</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <h1>Clínica Vida+</h1>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="agendar.html">Agendar Consulta</a></li>
+        <li><a href="medico.html">Médicos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="unidade.html">Unidades</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section fade-in">
+      <h2>Agende sua Consulta</h2>
+      <p>Preencha o formulário abaixo para marcar sua consulta de forma rápida e prática.</p>
+
+      <form id="formAgendamento">
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx-xxxx" required>
+
+        <label for="sintoma">Sintoma principal:</label>
+        <input type="text" id="sintoma" name="sintoma" placeholder="Ex: dor no peito">
+
+        <label for="especialidade">Especialidade sugerida:</label>
+        <input type="text" id="especialidade" name="especialidade" readonly>
+
+        <label for="data">Data da consulta:</label>
+        <input type="date" id="data" name="data" required>
+
+        <label for="hora">Horário:</label>
+        <input type="time" id="hora" name="hora" required>
+
+        <label for="satisfacao">Nível de satisfação com o agendamento:</label>
+        <meter id="satisfacao" value="0.7" min="0" max="1">70%</meter>
+
+        <button type="submit">Confirmar Agendamento</button>
+      </form>
+
+      
+      <div class="progress-area">
+        <p>Processando seu agendamento...</p>
+        <progress id="progresso" value="0" max="100"></progress>
+      </div>
+
+      
+      <dialog id="dialogConfirmacao">
+        <p id="mensagemConfirmacao"></p>
+        <button id="fecharDialog">Fechar</button>
+      </dialog>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Clínica Vida+. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
